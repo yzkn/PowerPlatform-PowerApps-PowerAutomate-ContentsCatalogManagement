@@ -1,0 +1,286 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{4abb5964-ac77-4684-9484-ece606d5ecb4}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{025f21e1-c352-438a-a994-2eb429cd2373}" IsUserDefined="1">
+          <labels>
+            <label description="全般" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{7033f5b7-6b15-41e0-bbb8-47d0447dfcc4}">
+                  <labels>
+                    <label description="全般" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{8fc18223-7f03-46df-a627-9e75ba81f7ce}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="シリーズ" languagecode="1041" />
+                        </labels>
+                        <control id="yu_series" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="yu_series" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{075f0a87-431f-4f9c-843d-8c50046d97e3}">
+                        <labels>
+                          <label description="タイトル" languagecode="1041" />
+                        </labels>
+                        <control id="yu_title" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="yu_title" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{98aa9014-cdbd-4ffc-ad39-b59c84b4624c}" visible="false">
+                        <labels>
+                          <label description="所有者" languagecode="1041" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{6757db95-6cf5-4728-9caf-130a0f9d6223}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="サブタイトル" languagecode="1041" />
+                        </labels>
+                        <control id="yu_subtitle" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="yu_subtitle" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{3424a626-4a22-41a8-81a7-bcbbae8f3915}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="概要" languagecode="1041" />
+                        </labels>
+                        <control id="yu_overview" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="yu_overview" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{585f6780-b748-4d61-9d05-64f43f724082}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="説明" languagecode="1041" />
+                        </labels>
+                        <control id="yu_description" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="yu_description" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="null_section_3" id="4c17a37c-dd90-4bdc-b23c-e0e03a15cc2f" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="111" labelwidth="115">
+                  <labels>
+                    <label description="画像" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{a0e16bec-3fe5-4560-957e-95e35af20c13}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="画像（アイコン）" languagecode="1041" />
+                        </labels>
+                        <control id="yu_imageicon" classid="{7E548B0D-209C-477B-9DCD-F0F44472381D}" datafieldname="yu_imageicon" disabled="false" />
+                      </cell>
+                      <cell id="{c91861b9-7396-42f2-981b-0b3c5a438890}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="画像（サムネイル）" languagecode="1041" />
+                        </labels>
+                        <control id="yu_imagethumbnail" classid="{7E548B0D-209C-477B-9DCD-F0F44472381D}" datafieldname="yu_imagethumbnail" disabled="false" />
+                      </cell>
+                      <cell id="{1e314040-3e8d-4610-bcf0-154479366314}" userspacer="true" showlabel="false" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="" languagecode="1041" />
+                        </labels>
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{51dfe8d0-d5d6-4fc6-960f-17d2cd451030}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="画像（スクリーンショット横01）" languagecode="1041" />
+                        </labels>
+                        <control id="yu_imagescreenshothorizontal01" classid="{7E548B0D-209C-477B-9DCD-F0F44472381D}" datafieldname="yu_imagescreenshothorizontal01" disabled="false" />
+                      </cell>
+                      <cell id="{820169d5-11e2-45be-87eb-4f44848466f8}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="画像（スクリーンショット横02）" languagecode="1041" />
+                        </labels>
+                        <control id="yu_imagescreenshothorizontal02" classid="{7E548B0D-209C-477B-9DCD-F0F44472381D}" datafieldname="yu_imagescreenshothorizontal02" disabled="false" />
+                      </cell>
+                      <cell id="{b3be17c6-f482-4825-8a27-a90e010d4eaa}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="画像（スクリーンショット横03）" languagecode="1041" />
+                        </labels>
+                        <control id="yu_imagescreenshothorizontal03" classid="{7E548B0D-209C-477B-9DCD-F0F44472381D}" datafieldname="yu_imagescreenshothorizontal03" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{ea2684e0-7f71-41d8-9a12-d5dbd658597f}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="画像（スクリーンショット縦01）" languagecode="1041" />
+                        </labels>
+                        <control id="yu_imagescreenshotvertical01" classid="{7E548B0D-209C-477B-9DCD-F0F44472381D}" datafieldname="yu_imagescreenshotvertical01" disabled="false" />
+                      </cell>
+                      <cell id="{13c9aff7-c89a-40c6-8cf1-71256cb84a94}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="画像（スクリーンショット縦02）" languagecode="1041" />
+                        </labels>
+                        <control id="yu_imagescreenshotvertical02" classid="{7E548B0D-209C-477B-9DCD-F0F44472381D}" datafieldname="yu_imagescreenshotvertical02" disabled="false" />
+                      </cell>
+                      <cell id="{149b1393-b71b-4526-8d40-0f0fc3245c70}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="画像（スクリーンショット縦03）" languagecode="1041" />
+                        </labels>
+                        <control id="yu_imagescreenshotvertical03" classid="{7E548B0D-209C-477B-9DCD-F0F44472381D}" datafieldname="yu_imagescreenshotvertical03" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="null_section_4" id="374af523-4f3d-4329-a589-01c14f6c2d5a" IsUserDefined="0" locklevel="0" showlabel="false" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="11" labelwidth="115">
+                  <labels>
+                    <label description="新しいセクション" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{67e1f879-aadf-460f-b38a-1a040e83f731}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="承認者" languagecode="1041" />
+                        </labels>
+                        <control id="yu_approver" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="yu_approver" disabled="false" />
+                      </cell>
+                      <cell id="{b144ab4d-78e8-465f-9f37-633f8a2329c5}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="公開状況" languagecode="1041" />
+                        </labels>
+                        <control id="yu_publishstatus" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="yu_publishstatus" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="null_section_5" id="c11780e8-cb14-4db3-83a6-ea0e64598b88" IsUserDefined="0" locklevel="0" showlabel="false" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="11" labelwidth="115">
+                  <labels>
+                    <label description="新しいセクション" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{43f23600-a823-45f1-8b1a-693c7a2424a2}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="作成者" languagecode="1041" />
+                        </labels>
+                        <control id="createdby" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="createdby" disabled="false" />
+                      </cell>
+                      <cell id="{b5d7c0c9-c516-42c0-b977-cc1fb3acb26e}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="作成日" languagecode="1041" />
+                        </labels>
+                        <control id="createdon" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="createdon" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{0cd08b08-4c3b-4ab3-9324-f1e38e7095cb}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="修正者" languagecode="1041" />
+                        </labels>
+                        <control id="modifiedby" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="modifiedby" disabled="false" />
+                      </cell>
+                      <cell id="{3e19650c-5d86-4aae-99a2-05959bf754d3}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="修正日" languagecode="1041" />
+                        </labels>
+                        <control id="modifiedon" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="modifiedon" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="null_section_6" id="3006c61e-4d21-4f83-865f-555e006d4ca7" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115">
+                  <labels>
+                    <label description="関連申請データ" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell locklevel="0" id="{60864294-7acc-46ad-a026-8c477839d8ef}" rowspan="4" colspan="1" auto="false" showlabel="false">
+                        <labels>
+                          <label description="New SG control 1668430183039" languagecode="1041" />
+                        </labels>
+                        <control indicationOfSubgrid="true" id="Subgrid_new_1" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}">
+                          <parameters>
+                            <RecordsPerPage>4</RecordsPerPage>
+                            <AutoExpand>Fixed</AutoExpand>
+                            <EnableQuickFind>false</EnableQuickFind>
+                            <EnableViewPicker>false</EnableViewPicker>
+                            <EnableChartPicker>true</EnableChartPicker>
+                            <ChartGridMode>All</ChartGridMode>
+                            <TargetEntityType>yu_applicationrecord</TargetEntityType>
+                            <ViewId>{98F0ED2F-8E08-46B5-86C8-D400EB1E5F26}</ViewId>
+                            <ViewIds>{98F0ED2F-8E08-46B5-86C8-D400EB1E5F26}</ViewIds>
+                            <RelationshipName>yu_CatalogItem_yu_CatalogItem_yu_Applicat</RelationshipName>
+                            <VisualizationId>{488AA353-1064-ED11-9561-00224862708A}</VisualizationId>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{66360c28-290e-4785-b0b3-e2f59c53cc5d}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{85409101-9b5a-4bea-bf6c-4caf8c1e7574}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{64691e91-2184-472d-b44b-9ecdbc5c83a9}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{dc3656ab-1048-4801-a6cb-40ce34e34837}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{741dc63e-402f-42cf-b8c9-153db54ede2b}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{5911d17d-a20c-45fc-b9f3-0f0ba0b87462}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{395634f0-dd5f-4e5a-840a-55b053b4b029}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{15d60f06-98de-4e45-b693-56d812e87e4b}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="情報" languagecode="1041" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="このエンティティ用のフォームです。" languagecode="1041" />
+    </Descriptions>
+  </systemform>
+</forms>

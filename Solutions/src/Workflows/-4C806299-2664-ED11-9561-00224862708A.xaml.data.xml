@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Workflow WorkflowId="{4c806299-2664-ed11-9561-00224862708a}" Name="カタログアイテム作成ウィザード" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <XamlFileName>/Workflows/-4C806299-2664-ED11-9561-00224862708A.xaml</XamlFileName>
+  <Type>1</Type>
+  <Subprocess>0</Subprocess>
+  <Category>4</Category>
+  <Mode>0</Mode>
+  <Scope>4</Scope>
+  <OnDemand>0</OnDemand>
+  <TriggerOnCreate>1</TriggerOnCreate>
+  <TriggerOnDelete>0</TriggerOnDelete>
+  <AsyncAutodelete>0</AsyncAutodelete>
+  <SyncWorkflowLogOnFailure>0</SyncWorkflowLogOnFailure>
+  <StateCode>1</StateCode>
+  <StatusCode>2</StatusCode>
+  <processorder>100</processorder>
+  <RunAs>1</RunAs>
+  <UniqueName>yu_createcatalogitem</UniqueName>
+  <IsTransacted>1</IsTransacted>
+  <IntroducedVersion>2.0.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <BusinessProcessType>0</BusinessProcessType>
+  <IsCustomProcessingStepAllowedForOtherPublishers>1</IsCustomProcessingStepAllowedForOtherPublishers>
+  <ProcessTriggerScope>1</ProcessTriggerScope>
+  <PrimaryEntity>yu_CatalogItem</PrimaryEntity>
+  <LocalizedNames>
+    <LocalizedName languagecode="1041" description="カタログアイテム作成ウィザード" />
+  </LocalizedNames>
+  <labels>
+    <steplabels id="{647703ca-bcff-4961-9bcc-a05b0a0c7b67}">
+      <label languagecode="1041" description="タイトル確認" />
+    </steplabels>
+    <steplabels id="{b45bb870-2f3b-4ac8-af99-7e893871333a}">
+      <label languagecode="1041" description="シリーズ名" />
+    </steplabels>
+    <steplabels id="{864da9e3-9253-4a78-89bf-cc79c3ebe570}">
+      <label languagecode="1041" description="タイトル" />
+    </steplabels>
+    <steplabels id="{87637c0b-c0bc-4d16-8866-9a7e30bbf1c9}">
+      <label languagecode="1041" description="サブタイトル" />
+    </steplabels>
+    <steplabels id="{6d8da4be-fe79-4d10-97fc-9028947bfa99}">
+      <label languagecode="1041" description="説明追記" />
+    </steplabels>
+    <steplabels id="{203b902f-bf4d-485f-a10b-b7a8b28cae64}">
+      <label languagecode="1041" description="概要" />
+    </steplabels>
+    <steplabels id="{e82bec6d-ca4f-4831-883e-384a3701963b}">
+      <label languagecode="1041" description="説明" />
+    </steplabels>
+    <steplabels id="{f6645c21-3d8e-4c68-ab9a-e7581cdbc5e7}">
+      <label languagecode="1041" description="画像追加" />
+    </steplabels>
+    <steplabels id="{51c62eea-bfb2-4f43-a061-c9effc6f0de2}">
+      <label languagecode="1041" description="公開状況" />
+    </steplabels>
+    <steplabels id="{50499da0-5ab3-4c54-9cc8-a162a05df048}">
+      <label languagecode="1041" description="公開状況更新" />
+    </steplabels>
+    <steplabels id="{716cf186-58ff-4dc0-8b71-ece06e3d1462}">
+      <label languagecode="1041" description="公開状況" />
+    </steplabels>
+  </labels>
+</Workflow>

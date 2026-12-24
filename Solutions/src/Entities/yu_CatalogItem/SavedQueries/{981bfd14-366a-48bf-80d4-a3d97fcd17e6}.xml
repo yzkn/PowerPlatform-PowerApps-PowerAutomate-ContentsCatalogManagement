@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{981bfd14-366a-48bf-80d4-a3d97fcd17e6}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="yu_title" select="1" icon="1" preview="1">
+        <row name="result" id="yu_catalogitemid">
+          <cell name="yu_series" width="74" />
+          <cell name="yu_title" width="181" />
+          <cell name="yu_subtitle" width="108" />
+          <cell name="yu_overview" width="100" />
+          <cell name="yu_description" width="100" />
+          <cell name="createdon" width="125" />
+          <cell name="createdby" width="100" />
+          <cell name="modifiedon" width="100" />
+          <cell name="modifiedby" width="100" />
+          <cell name="yu_approver" width="100" />
+          <cell name="yu_publishstatus" width="100" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical" distinct="true">
+        <entity name="yu_catalogitem">
+          <attribute name="yu_catalogitemid" />
+          <attribute name="yu_title" />
+          <attribute name="createdon" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+            <filter type="or">
+              <condition attribute="createdby" operator="eq-userid" />
+              <condition attribute="modifiedby" operator="eq-userid" />
+              <condition attribute="yu_approver" operator="eq-userid" />
+            </filter>
+          </filter>
+          <attribute name="yu_overview" />
+          <attribute name="yu_description" />
+          <attribute name="createdby" />
+          <attribute name="modifiedby" />
+          <attribute name="modifiedon" />
+          <order attribute="modifiedon" descending="true" />
+          <attribute name="yu_approver" />
+          <attribute name="yu_publishstatus" />
+          <attribute name="yu_series" />
+          <attribute name="yu_subtitle" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="アクティブなカタログアイテム" languagecode="1041" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

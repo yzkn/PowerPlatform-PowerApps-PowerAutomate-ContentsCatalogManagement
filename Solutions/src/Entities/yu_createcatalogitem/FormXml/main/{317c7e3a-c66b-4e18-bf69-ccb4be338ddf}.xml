@@ -1,0 +1,149 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{317c7e3a-c66b-4e18-bf69-ccb4be338ddf}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{647703ca-bcff-4961-9bcc-a05b0a0c7b67}" name="StageStep3" locklevel="0" expanded="true" visible="false" labelid="{1eab8534-b255-4ac3-8256-d648573af121}">
+          <labels>
+            <label description="タイトル確認" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{e5b30eeb-279b-2810-888a-15a66d35f856}" name="StageStep3_section1" labelid="{a3ca6aa3-a447-451c-8c7b-bcca57bb100f}">
+                  <labels>
+                    <label description="タイトル確認" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{b45bb870-2f3b-4ac8-af99-7e893871333a}" showlabel="true" visible="true" labelid="{cba27ba0-ada9-452e-a545-8aaa78135374}">
+                        <labels>
+                          <label description="シリーズ名" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_yu_catalogitem_yu_createcatalogitem:yu_series" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="yu_series" disabled="false" relationship="bpf_yu_catalogitem_yu_createcatalogitem" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{864da9e3-9253-4a78-89bf-cc79c3ebe570}" showlabel="true" visible="true" labelid="{1ddcc764-f310-4d84-8ed8-8c5024dd6b8d}">
+                        <labels>
+                          <label description="タイトル" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_yu_catalogitem_yu_createcatalogitem:yu_title" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="yu_title" disabled="false" relationship="bpf_yu_catalogitem_yu_createcatalogitem" isrequired="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{87637c0b-c0bc-4d16-8866-9a7e30bbf1c9}" showlabel="true" visible="true" labelid="{269914c7-af56-46bd-aad3-5c64f4317aae}">
+                        <labels>
+                          <label description="サブタイトル" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_yu_catalogitem_yu_createcatalogitem:yu_subtitle" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="yu_subtitle" disabled="false" relationship="bpf_yu_catalogitem_yu_createcatalogitem" isrequired="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab verticallayout="true" id="{6d8da4be-fe79-4d10-97fc-9028947bfa99}" name="StageStep11" locklevel="0" expanded="true" visible="false" labelid="{090ef704-8b8d-4888-ae28-4f39292a94f1}">
+          <labels>
+            <label description="説明追記" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{da019299-cc3a-03f8-76dd-0d9e57af47b1}" name="StageStep11_section1" labelid="{82673d2c-608d-4975-af07-3c8694d5a01c}">
+                  <labels>
+                    <label description="説明追記" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{203b902f-bf4d-485f-a10b-b7a8b28cae64}" showlabel="true" visible="true" labelid="{16f04d8f-29f0-46e9-a7e9-1fb077977316}">
+                        <labels>
+                          <label description="概要" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_yu_catalogitem_yu_createcatalogitem:yu_overview" classid="{e0dece4b-6fc8-4a8f-a065-082708572369}" datafieldname="yu_overview" disabled="false" relationship="bpf_yu_catalogitem_yu_createcatalogitem" isrequired="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{e82bec6d-ca4f-4831-883e-384a3701963b}" showlabel="true" visible="true" labelid="{1fcb7bbf-a255-4464-8ebd-f36cb035ba0b}">
+                        <labels>
+                          <label description="説明" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_yu_catalogitem_yu_createcatalogitem:yu_description" classid="{e0dece4b-6fc8-4a8f-a065-082708572369}" datafieldname="yu_description" disabled="false" relationship="bpf_yu_catalogitem_yu_createcatalogitem" isrequired="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab verticallayout="true" id="{f6645c21-3d8e-4c68-ab9a-e7581cdbc5e7}" name="StageStep17" locklevel="0" expanded="true" visible="false" labelid="{d448e767-1cc3-46fe-88ad-7b18fb047854}">
+          <labels>
+            <label description="画像追加" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{1ab0d535-bf9f-b415-741e-194d7205fefb}" name="StageStep17_section1" labelid="{fe7ce241-1f44-4afe-a46f-c30023313b03}">
+                  <labels>
+                    <label description="画像追加" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{51c62eea-bfb2-4f43-a061-c9effc6f0de2}" showlabel="true" visible="true" labelid="{54d978c3-717d-4a16-9310-35f73967e91d}">
+                        <labels>
+                          <label description="公開状況" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_yu_catalogitem_yu_createcatalogitem:yu_publishstatus" classid="{3ef39988-22bb-4f0b-bbbe-64b5a3748aee}" datafieldname="yu_publishstatus" disabled="false" relationship="bpf_yu_catalogitem_yu_createcatalogitem" isrequired="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab verticallayout="true" id="{50499da0-5ab3-4c54-9cc8-a162a05df048}" name="StageStep21" locklevel="0" expanded="true" visible="false" labelid="{94b0df06-f6c6-4e6b-9f08-60d5ee9c0aa6}">
+          <labels>
+            <label description="公開状況更新" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{4664cc1d-2b68-5bf4-3782-9ba8417d5efd}" name="StageStep21_section1" labelid="{134793fe-b983-40a0-a2f8-91c0bfaecaa0}">
+                  <labels>
+                    <label description="公開状況更新" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{716cf186-58ff-4dc0-8b71-ece06e3d1462}" showlabel="true" visible="true" labelid="{144502c5-43c7-4e68-abb9-0180d8d2582f}">
+                        <labels>
+                          <label description="公開状況" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_yu_catalogitem_yu_createcatalogitem:yu_publishstatus" classid="{3ef39988-22bb-4f0b-bbbe-64b5a3748aee}" datafieldname="yu_publishstatus" disabled="false" relationship="bpf_yu_catalogitem_yu_createcatalogitem" isrequired="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="情報" languagecode="1041" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="このエンティティ用のフォームです。" languagecode="1041" />
+    </Descriptions>
+  </systemform>
+</forms>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WebResource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <WebResourceId>{af5f7ecc-5328-5081-a33f-0afc65f7176d}</WebResourceId>
+  <Name>yu_applicationrecord_form.js</Name>
+  <DisplayName>申請データのフォーム</DisplayName>
+  <WebResourceType>3</WebResourceType>
+  <IntroducedVersion>2.1.0.0</IntroducedVersion>
+  <IsEnabledForMobileClient>0</IsEnabledForMobileClient>
+  <IsAvailableForMobileOffline>0</IsAvailableForMobileOffline>
+  <IsCustomizable>1</IsCustomizable>
+  <CanBeDeleted>1</CanBeDeleted>
+  <IsHidden>0</IsHidden>
+  <FileName>/WebResources/yu_applicationrecord_formjsAF5F7ECC-5328-5081-A33F-0AFC65F7176D</FileName>
+</WebResource>
