@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<optionset Name="yu_publishstatus" localizedName="公開状況" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <OptionSetType>picklist</OptionSetType>
+  <IsGlobal>1</IsGlobal>
+  <IntroducedVersion>2.0.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <ExternalTypeName></ExternalTypeName>
+  <displaynames>
+    <displayname description="公開状況" languagecode="1041" />
+  </displaynames>
+  <options>
+    <option value="128440000" ExternalValue="" Color="#c0ffff">
+      <labels>
+        <label description="新規" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="128440001" ExternalValue="" Color="#00ffff">
+      <labels>
+        <label description="下書き" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="128440002" ExternalValue="" Color="#00ffc0">
+      <labels>
+        <label description="保留中" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="128440003" ExternalValue="" Color="#0000ff">
+      <labels>
+        <label description="公開中" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="128440004" ExternalValue="" Color="#ff0000">
+      <labels>
+        <label description="削除" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="128440005" ExternalValue="" Color="#ff00c0">
+      <labels>
+        <label description="公開期間前" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="128440006" ExternalValue="" Color="#ff0000">
+      <labels>
+        <label description="公開期間終了" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+  </options>
+</optionset>

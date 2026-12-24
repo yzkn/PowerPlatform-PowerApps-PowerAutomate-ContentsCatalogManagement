@@ -1,0 +1,14 @@
+<environmentvariabledefinition schemaname="yu_catalog_adminmail">
+  <defaultvalue>なし</defaultvalue>
+  <description default="承認者も上司も見つからない申請の承認者と、フローが失敗したときの通知の宛先。複数の場合はセミコロン (;) で区切る。「なし」にすると使わない">
+    <label description="承認者も上司も見つからない申請の承認者と、フローが失敗したときの通知の宛先。複数の場合はセミコロン (;) で区切る。「なし」にすると使わない" languagecode="1041" />
+  </description>
+  <displayname default="Catalog 管理者のメール">
+    <label description="Catalog 管理者のメール" languagecode="1041" />
+  </displayname>
+  <introducedversion>2.1.0.0</introducedversion>
+  <iscustomizable>1</iscustomizable>
+  <isrequired>0</isrequired>
+  <secretstore>0</secretstore>
+  <type>100000000</type>
+</environmentvariabledefinition>

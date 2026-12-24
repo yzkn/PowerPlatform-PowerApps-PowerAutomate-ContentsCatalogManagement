@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="bpf_yu_catalogitem_yu_createcatalogitem" />
+  <EntityRelationship Name="business_unit_yu_applicationrecord" />
+  <EntityRelationship Name="business_unit_yu_catalogitem" />
+  <EntityRelationship Name="FileAttachment_yu_ApplicationRecord_yu_Manual" />
+  <EntityRelationship Name="lk_yu_applicationrecord_createdby" />
+  <EntityRelationship Name="lk_yu_applicationrecord_modifiedby" />
+  <EntityRelationship Name="lk_yu_catalogitem_createdby" />
+  <EntityRelationship Name="lk_yu_catalogitem_modifiedby" />
+  <EntityRelationship Name="lk_yu_createcatalogitem_activestageid" />
+  <EntityRelationship Name="lk_yu_createcatalogitem_createdby" />
+  <EntityRelationship Name="lk_yu_createcatalogitem_modifiedby" />
+  <EntityRelationship Name="lk_yu_createcatalogitem_processid" />
+  <EntityRelationship Name="organization_yu_createcatalogitem" />
+  <EntityRelationship Name="owner_yu_applicationrecord" />
+  <EntityRelationship Name="owner_yu_catalogitem" />
+  <EntityRelationship Name="team_yu_applicationrecord" />
+  <EntityRelationship Name="team_yu_catalogitem" />
+  <EntityRelationship Name="user_yu_applicationrecord" />
+  <EntityRelationship Name="user_yu_catalogitem" />
+  <EntityRelationship Name="yu_ApplicationRecord_Approver_SystemUser" />
+  <EntityRelationship Name="yu_CatalogItem_Approver_SystemUser" />
+  <EntityRelationship Name="yu_CatalogItem_yu_CatalogItem_yu_Applicat" />
+</EntityRelationships>

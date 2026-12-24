@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{98f0ed2f-8e08-46b5-86c8-d400eb1e5f26}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="yu_title" select="1" icon="1" preview="1">
+        <row name="result" id="yu_applicationrecordid">
+          <cell name="yu_title" width="300" />
+          <cell name="yu_overview" width="100" />
+          <cell name="createdby" width="100" />
+          <cell name="createdon" width="100" />
+          <cell name="modifiedby" width="100" />
+          <cell name="modifiedon" width="100" />
+          <cell name="yu_approver" width="100" />
+          <cell name="yu_applicationstatus" width="100" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical" distinct="true">
+        <entity name="yu_applicationrecord">
+          <attribute name="yu_applicationrecordid" />
+          <attribute name="yu_title" />
+          <attribute name="yu_overview" />
+          <attribute name="createdby" />
+          <attribute name="createdon" />
+          <attribute name="modifiedby" />
+          <attribute name="modifiedon" />
+          <order attribute="modifiedon" descending="true" />
+          <attribute name="yu_applicationstatus" />
+          <attribute name="yu_approver" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+            <filter type="or">
+              <condition attribute="createdby" operator="eq-userid" />
+              <condition attribute="modifiedby" operator="eq-userid" />
+              <condition attribute="yu_approver" operator="eq-userid" />
+            </filter>
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="アクティブな申請データ" languagecode="1041" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

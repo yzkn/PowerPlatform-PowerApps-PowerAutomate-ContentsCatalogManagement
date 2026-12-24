@@ -1,0 +1,14 @@
+<environmentvariabledefinition schemaname="yu_catalog_autopublish">
+  <defaultvalue>はい</defaultvalue>
+  <description default="「はい」にすると、承認されたカタログアイテムを「公開中」にする。「いいえ」にすると「下書き」にする">
+    <label description="「はい」にすると、承認されたカタログアイテムを「公開中」にする。「いいえ」にすると「下書き」にする" languagecode="1041" />
+  </description>
+  <displayname default="Catalog 承認後に公開">
+    <label description="Catalog 承認後に公開" languagecode="1041" />
+  </displayname>
+  <introducedversion>2.1.0.0</introducedversion>
+  <iscustomizable>1</iscustomizable>
+  <isrequired>0</isrequired>
+  <secretstore>0</secretstore>
+  <type>100000000</type>
+</environmentvariabledefinition>
